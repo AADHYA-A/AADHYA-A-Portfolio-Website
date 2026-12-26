@@ -9,12 +9,6 @@ const CONTACT_METHODS = [
     Icon: Mail,
   },
   {
-    label: 'Mobile',
-    value: '+91 8147297635',
-    href: 'tel:+918147297635',
-    Icon: Phone,
-  },
-  {
     label: 'LinkedIn',
     value: 'aadhya-a-317790250',
     href: 'https://linkedin.com/in/aadhya-a-317790250',
