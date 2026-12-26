@@ -16,7 +16,7 @@ const PUBLICATIONS = [
     color: '#C084FC',
   },
   {
-    venue: ' 6th International Conference on Circuits, Control, Communication and Computing (I4C–2026)',
+    venue: 'IEEE Xplore · I4C–2026',
     title: 'TinyKannada: Edge AI Framework for Offline Kannada NLP on Resource-Constrained Android Devices',
     highlight: 'Lightweight offline Kannada NLP optimized for low-resource Android',
     status: 'Published',
