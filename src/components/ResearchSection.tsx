@@ -20,7 +20,7 @@ const PUBLICATIONS = [
     title: 'TinyKannada: Edge AI Framework for Offline Kannada NLP on Resource-Constrained Android Devices',
     highlight: 'Lightweight offline Kannada NLP optimized for low-resource Android',
     status: 'Published',
-    color: '#6B7280',
+    color: '#7C6AF7',
   },
 ];
 
